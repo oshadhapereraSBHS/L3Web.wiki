@@ -31,5 +31,7 @@
 ### Background
 * Rodrigo Perez, https://unsplash.com/photos/-YHxEMupPBo
 
+###Chess board
+* Daily puzzle from Chess.com - https://www.chess.com/daily-chess-puzzle
 
 Note: Contact, sign up and checkout forms do record user input using javascript but do not notify web page owners of any messages/sign ups/order as this would require an SMTP server to be used.
