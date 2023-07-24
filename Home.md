@@ -1,5 +1,5 @@
 ### Sitemap
-![sitemap](https://github.com/oshadhapereraSBHS/L3Web/assets/80649645/2b385230-c481-4692-93dd-d40f71757be0)
+![image](https://github.com/oshadhapereraSBHS/L3Web/assets/80649645/f73b1bd1-dddf-45bf-bde0-116302e139e9)
 
 ### Colour palette
 #E5E3DF, #06D6A0, #118AB2, #073B4C 
