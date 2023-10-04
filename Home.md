@@ -36,7 +36,5 @@
 
 Note: Contact, sign up and checkout forms do record user input using javascript but do not notify web page owners of any messages/sign ups/order as this would require an SMTP server to be used.
 
-See OneNote Development Journal for information on UX methodologies used.
-
-Mockup from previous standard
+Mockup
 ![GetImage](https://github.com/oshadhapereraSBHS/L3Web/assets/80649645/edac6f26-bf08-47d6-9e87-b06084ab3ef0)
